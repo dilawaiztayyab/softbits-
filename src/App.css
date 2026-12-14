@@ -1,0 +1,161 @@
+.mera-btn {
+  font-size: 12px !important;
+  padding: 4px 10px !important;
+  border-radius: 5px;
+    width: fit-content !important; 
+  align-self: center;
+  
+}
+
+.development {
+  padding: 60px 8%;
+  background-color: #f9f9ff;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.development > p {
+  font-size: 20px;
+  color: #1a202c;
+  margin-bottom: 5px;
+}
+
+.development > h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a202c;
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+
+.approach {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+.approach-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: #ffffff;
+  border: 1px solid #e7daed;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.approach-card .icon img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.card-content h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 10px 0;
+}
+
+.card-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4a5568;
+  margin: 0;
+}
+
+/* 1st icon */
+.approach-card:nth-child(1) .icon {
+    background-color:#29272E;
+}
+
+/* 2nd icon */
+.approach-card:nth-child(2) .icon {
+    background-color:#68DBF2;
+}
+
+/* 3rd icon */
+.approach-card:nth-child(3) .icon {
+    background-color: #FF92AE;
+}
+
+/* 4th icon */
+.approach-card:nth-child(4) .icon {
+    background-color:#67E9F1;
+}
+
+/* 5th icon */
+.approach-card:nth-child(5) .icon {
+    background-color:#F7936F;
+}
+
+/* 6th icon */
+.approach-card:nth-child(6) .icon {
+    background-color:#F76680;
+}
+
+
+@media (max-width: 768px) {
+  .approach {
+    grid-template-columns: 1fr;
+  }
+}
+.resources{
+    width: 100%;
+    margin-top: 30px;
+}
+.featured {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.read-more-link {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+
+    color: #0099cc;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.read-more-link span {
+    font-size: 30px;
+    font-weight: 300;
+    line-height: 1;
+}
+.about{
+    background-color: #F9F9FF;
+}
+.about h2{
+    text-align: center;
+}
+
+
+.contact-section {
+  min-height: 230px;
+}
+
+.contact-section h3 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.contact-section p {
+  color: #777;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.contact-icon {
+  color: #0077b5;
+  font-size: 45px;
+}
+
